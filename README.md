@@ -76,10 +76,11 @@ A NestJS-based service to process FPS match logs, persist match data, and expose
 ## API Endpoints
 
 - `POST /logs/upload` : Upload a .txt log file (multiple matches supported).
-- `GET /matches/:id/ranking` : Retrieve per-match ranking with frags and deaths.
-- `GET /players/global-ranking` : Retrieve global player leaderboard.
-- `GET /matches/:id/stats` : Retrieve detailed match statistics, including streaks and awards.
-- `GET /api` : Check all endpoints documentaion.
+- `GET /ranking/matches/:matchId` : Retrieve per-match ranking and statistics for a given match.
+- `GET /ranking/matches/game/:gameMatchId` : Retrieve per-match ranking by game match ID.
+- `GET /ranking/global` : Retrieve global player leaderboard across all processed matches.
+- `GET /players/stats?playerId=<uuid>&matchId=<uuid>` : Retrieve player-specific statistics (optional filters).
+- `GET /api` : Check all endpoints documentation.
 
 ## Testing
 
